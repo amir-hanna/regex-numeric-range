@@ -5,7 +5,7 @@ from regex_numeric_range_tester import test_range
 
 def invert_range_pattern(range_pattern):
     """Match complete digit runs outside a generated range."""
-    return rf'(?<!\d)(?!(?:{range_pattern})(?!\d))\d+(?!\d)'
+    return rf'(?<!\d)(?!(?:{range_pattern})(?!\d))\d+'
 
 
 if __name__ == "__main__":
