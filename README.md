@@ -50,3 +50,11 @@ Use ordinary ASCII decimal integers without leading zeros. The inverter treats p
 ## Tests
 
 Run `python -m unittest -v` from the project directory. The suite compares both patterns with integer comparisons, checks the interactive scripts and verifies the tester's summary.
+
+## AI disclosure
+
+The Python scripts, tests and GitHub Actions workflow were generated with OpenAI ChatGPT.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
