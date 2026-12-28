@@ -53,7 +53,7 @@ Run `python -m unittest -v` from the project directory. The suite compares both 
 
 ## AI disclosure
 
-The Python scripts, tests and GitHub Actions workflow were generated with OpenAI ChatGPT.
+The Python scripts, tests and GitHub Actions workflow were mostly generated with OpenAI ChatGPT.
 
 ## License
 
